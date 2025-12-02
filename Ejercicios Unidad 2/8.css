@@ -1,0 +1,15 @@
+h1 {
+            letter-spacing: 6px;
+            word-spacing: 20px;
+            text-transform: uppercase;
+        }
+        h2 {
+            letter-spacing: 4px;
+            word-spacing: 12px;
+            text-transform: uppercase;
+        }
+        h3 {
+            letter-spacing: 2px;
+            word-spacing: 6px;
+            text-transform: uppercase;
+        }

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Ejercicio Tablas (X) - Corregido</title>
+  <style>
+    table { border-collapse: collapse; }
+    table, td { border: 2px solid #666; }
+    td { padding: 6px; vertical-align: middle; }
+    .inner td { border: 2px solid #999; padding: 6px; text-align:center; }
+  </style>
+</head>
+<body>
+
+<table cellpadding="0" cellspacing="0">
+  <!-- FILA 1 -->
+  <tr>
+    <!-- columna izquierda: 1a | 1b -->
+    <td>
+      <table class="inner" cellpadding="0" cellspacing="0">
+        <tr>
+          <td>1a</td>
+          <td>1b</td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- columna derecha: cuadro 2 (2a 2b / 2c 2c) -->
+    <td>
+      <table class="inner" cellpadding="0" cellspacing="0">
+        <tr>
+          <td>2a</td>
+          <td>2b</td>
+        </tr>
+        <tr>
+          <td>2c</td>
+          <td>2c</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- FILA 2 -->
+  <tr>
+    <!-- columna izquierda: 3a -->
+    <td>3a</td>
+
+    <!-- columna derecha: 4a1 4a2 4a3 (fila horizontal) -->
+    <td>
+      <table class="inner" cellpadding="0" cellspacing="0">
+        <tr>
+          <td>4a1</td>
+          <td>4a2</td>
+          <td>4a3</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- FILA 3 -->
+  <tr>
+    <!-- columna izquierda: cuadricula 3b (2x2) -->
+    <td>
+      <table class="inner" cellpadding="0" cellspacing="0">
+        <tr>
+          <td>3b1</td>
+          <td>3b2</td>
+        </tr>
+        <tr>
+          <td>3b3</td>
+          <td>3b4</td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- columna derecha: 4b (celda grande) -->
+    <td style="height:120px; width:240px;">4b</td>
+  </tr>
+</table>
+
+</body>
+</html>

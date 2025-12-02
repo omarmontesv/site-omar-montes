@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <script>
+    let nombre = prompt("Ingresa el nombre del postulante:");
+    let totalPreguntas = parseInt(prompt("Ingresa la cantidad total de preguntas:"));
+    let correctas = parseInt(prompt("Ingresa la cantidad de respuestas correctas:"));
+
+    let porcentaje = (correctas / totalPreguntas) * 100;
+    let nivel = "";
+
+    if (porcentaje >= 90) {
+      nivel = "Nivel superior";
+    } else if (porcentaje >= 75) {
+      nivel = "Nivel medio";
+    } else if (porcentaje >= 50) {
+      nivel = "Nivel regular";
+    } else {
+      nivel = "Fuera de nivel";
+    }
+    document.write("Postulante:" + nombre );
+    document.write("Total de preguntas: " + totalPreguntas + "<br>");
+    document.write("Respuestas correctas: " + correctas + "<br>");
+    document.write("Porcentaje: " + porcentaje.toFixed(2) + "%<br>");
+    document.write("Nivel obtenido:" + nivel );
+  </script>
+</body>
+</html>

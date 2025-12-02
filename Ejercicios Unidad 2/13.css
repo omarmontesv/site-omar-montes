@@ -1,0 +1,22 @@
+#cabecera {
+            background-color: #bbbbbb;
+            font-family: 'Courier New', Courier, monospace;
+            color: white;
+            text-align: center;
+            font-size: 20px;
+
+        }
+
+        #cuerpo {
+            background-color:  #cccccc;
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+            
+        }
+
+        #pie {
+            background-color: #bbbbbb;
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            color: yellow;
+        }

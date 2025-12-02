@@ -1,0 +1,163 @@
+body {
+    background-color: rgb(211, 100, 40);
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: 'Lucida Sans', sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========================= */
+/*        ENCABEZADO         */
+/* ========================= */
+.header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    background-color: #40547c; 
+    color: white;
+    padding: 0 20px;
+    box-sizing: border-box;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.header-section {
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Botón de regresar */
+.btn-regresar {
+    display: inline-block;
+    background-color: #2e3f6d;
+    color: #ffd166;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.btn-regresar:hover {
+    background-color: #ffd166;
+    color: #2e3f6d;
+    transform: scale(1.08);
+}
+
+/* ========================= */
+/*      CONTENIDO PRINCIPAL  */
+/* ========================= */
+.content {
+    text-align: center;
+    padding: 30px;
+    margin-top: 120px;
+    margin-bottom: 100px;
+    overflow-y: auto;
+    flex: 1;
+
+    /* Ocultar barra de scroll pero mantener scroll funcional */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* Edge e IE */
+}
+
+.content::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+/* ========================= */
+/*   GALERÍA DE TARJETAS     */
+/* ========================= */
+.galeria-ejercicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tarjeta {
+    background-color: #32425b;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+    color: #ffd166;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05);
+    background-color: #2e3f6d;
+}
+
+.tarjeta h3 {
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+/* ========================= */
+/*       BOTONES LINKS       */
+/* ========================= */
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.link-ejercicio {
+    text-decoration: none;
+    color: white;
+    background-color: #40547c;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    display: block;
+    text-align: center;
+}
+
+.link-ejercicio:hover {
+    background-color: #2e3f6d;
+    color: #ffd166;
+    transform: scale(1.05);
+}
+
+/* ========================= */
+/*          FOOTER           */
+/* ========================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #40547c;
+    z-index: 10;
+}
+
+.footer a {
+    color: #ffd166;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,10 @@
+p, h6 {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+        h6 {
+            color: blue;
+        }
+        p {
+            color: #aaaaaa;
+        }
